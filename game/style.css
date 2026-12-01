@@ -1,0 +1,38 @@
+/* UMBRA — page chrome. The game itself is drawn on the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05060d;
+  color: #cfd3ff;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  text-align: center;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border: 2px solid #2a2f5e;
+  border-radius: 10px;
+  background: #070818;
+  box-shadow: 0 0 42px rgba(88, 101, 242, 0.25), 0 0 120px rgba(0, 0, 0, 0.8);
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 10px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #7d84b8;
+}
